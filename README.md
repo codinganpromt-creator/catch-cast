@@ -1,6 +1,6 @@
 # Situs hukum Catch Cast (GitHub Pages)
 
-Folder ini berisi halaman publik yang dibutuhkan Google Play dan Facebook:
+Folder ini berisi halaman publik yang dibutuhkan Google Play:
 
 | Halaman | Alamat setelah dipublikasikan |
 | --- | --- |
